@@ -1,0 +1,1 @@
+![Untitled-2023-08-31-1119](https://github.com/Folody-Team/Folody-Bot/assets/81029660/921f2db2-8bb9-4b34-8db9-90703bafa5d6)
